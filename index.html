@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HEDGE — Helping Expressions Develop Growth in Effective Writing</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome Icons -->
@@ -240,7 +241,12 @@
                 line-height: 1.1;
             }
         }
-    </style>
+        /* Right/wrong colours that stay red/green in both light and dark mode */
+    .kw-bad { color: #b91c1c !important; }
+    .kw-good { color: #047857 !important; }
+    html[data-theme="dark"] .kw-bad { color: #f87171 !important; }
+    html[data-theme="dark"] .kw-good { color: #34d399 !important; }
+  </style>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-teal-500 selection:text-white">
 
@@ -250,9 +256,7 @@
             <div class="flex items-center justify-between h-20">
                 <!-- Branding -->
                 <a href="#home" class="flex items-center space-x-3 group">
-                    <div class="brand-mark w-11 h-11 bg-gradient-to-tr from-teal-500 to-emerald-400 rounded-xl flex items-center justify-center text-slate-900 font-extrabold text-xl shadow-lg group-hover:scale-105 transition-transform">
-                        <i class="fa-solid fa-house" aria-hidden="true"></i>
-                    </div>
+                    <img src="images/logo.png" alt="HEDGE logo" class="w-11 h-11 object-contain group-hover:scale-105 transition-transform">
                     <div class="flex flex-col">
                         <span class="font-extrabold text-2xl tracking-wider text-white group-hover:text-teal-400 transition-colors">HEDGE</span>
                         <span class="text-[10px] text-slate-400 tracking-tight font-light hidden sm:block">Academic Writing Precision</span>
@@ -302,6 +306,7 @@
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="text-center max-w-3xl mx-auto">
+                <img src="images/logo.png" alt="HEDGE: Helping Expressions Develop Growth in Effective Writing" class="mx-auto w-40 h-40 sm:w-52 sm:h-52 object-contain mb-4">
                 <span class="inline-flex items-center px-4 py-1.5 rounded-full text-xs font-semibold bg-teal-500/10 text-teal-400 border border-teal-500/30 mb-6">
                     <i class="fa-solid fa-graduation-cap mr-2"></i> Academic Writing Instructional Material
                 </span>
@@ -402,16 +407,16 @@
 <p class="text-slate-700 leading-relaxed mb-2">In academic writing, hedging devices allow writers to express ideas carefully and acknowledge that some claims carry limitations or alternative interpretations. They prevent writers from making overly strong statements, especially when the available evidence is still incomplete.</p>
 <h4 class="font-bold text-teal-700 mt-4 mb-1"><img src="images/example.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">Examples</h4>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800"><strong>Without Hedging:</strong> Online learning improves students’ academic performance.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800"><strong>With Hedging: </strong>Online learning may improve students’ academic performance.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad"><strong>Without Hedging:</strong> Online learning improves students’ academic performance.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good"><strong>With Hedging: </strong>Online learning may improve students’ academic performance.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800"><strong>Without Hedging:</strong> Social media harms student learning.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800"><strong>With Hedging:</strong> Excessive social media use could harm student learning.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad"><strong>Without Hedging:</strong> Social media harms student learning.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good"><strong>With Hedging:</strong> Excessive social media use could harm student learning.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800"><strong>Without Hedging: </strong>This method works for everyone.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800"><strong>With Hedging: </strong>This method seems effective for many learners.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad"><strong>Without Hedging: </strong>This method works for everyone.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good"><strong>With Hedging: </strong>This method seems effective for many learners.</p>
 </div>
 <p class="text-slate-700 leading-relaxed mb-2">According to Hyland (1998), hedging is an important linguistic resource that enables writers to express their degree of commitment to a proposition and recognize the possibility of alternative interpretations.</p>
 <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3"><img src="images/lesson.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">Why Are Hedging Devices Important?</h3>
@@ -423,23 +428,23 @@
 <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3"><img src="images/common-errors.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">1.3 Common Errors in Using Hedging Devices</h3>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2"><strong>Error 1</strong>: Confusing hedging with being weak or indecisive.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800"><strong>Incorrect</strong>: Hedging means I should sound unsure about everything.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800"><strong>Correct: </strong>Hedging means my language should match the strength of my evidence.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad"><strong>Incorrect</strong>: Hedging means I should sound unsure about everything.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good"><strong>Correct: </strong>Hedging means my language should match the strength of my evidence.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2"><strong>Error 2: </strong>Using hedging even when the fact is already well‑established.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800"><strong>Incorrect: </strong>It may be true that water boils at 100 degrees Celsius at sea level.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800"><strong>Correct</strong>: Water boils at 100 degrees Celsius at sea level.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad"><strong>Incorrect: </strong>It may be true that water boils at 100 degrees Celsius at sea level.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good"><strong>Correct</strong>: Water boils at 100 degrees Celsius at sea level.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2"><strong>Error 3:</strong> Mixing hedging words with absolute words in the same sentence.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: Everyone may agree that technology always improves learning.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: Many learners appear to believe that technology can support learning.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: Everyone may agree that technology always improves learning.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: Many learners appear to believe that technology can support learning.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 4: Not hedging at all, which makes the writing sound overconfident.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: This study proves that online education is the best form of education.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: This study suggests that online education can be effective for many learners.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: This study proves that online education is the best form of education.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: This study suggests that online education can be effective for many learners.</p>
 </div>
 <div class="mt-8 p-4 bg-slate-50 border border-slate-200 rounded-2xl"><h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3" style="margin-top:0"><img src="images/reflection.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">REFLECTION HUB — Lesson 1</h3>
 <p class="text-slate-700 leading-relaxed mb-2">Take a moment to think and answer:</p>
@@ -505,37 +510,37 @@
 <p class="text-slate-700 leading-relaxed mb-2"><strong>Should</strong> – Reasonable expectation or recommendation. Example: Educators should teach digital literacy alongside AI skills.</p>
 <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3"><img src="images/lesson.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">2.3 Modal Verbs in Argumentative Writing</h3>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Overstated Claim: AI replaces teachers.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Hedged: AI may complement rather than replace teachers.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Overstated Claim: AI replaces teachers.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Hedged: AI may complement rather than replace teachers.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Overstated Claim: All students will use AI in the future.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Hedged: Many students will probably use AI tools in their future careers.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Overstated Claim: All students will use AI in the future.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Hedged: Many students will probably use AI tools in their future careers.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Overstated Claim: AI guarantees better grades.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Hedged: AI could support students in achieving better academic performance.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Overstated Claim: AI guarantees better grades.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Hedged: AI could support students in achieving better academic performance.</p>
 </div>
 <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3"><img src="images/common-errors.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">2.4 Common Errors in Using Modal Verbs — Lesson 2</h3>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 1: Using two modal verbs together in one clause.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: Students might could improve their writing.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: Students might improve their writing.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: Students might could improve their writing.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: Students might improve their writing.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 2: Choosing a modal verb that is too strong when the evidence is weak.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: The results will prove that the intervention is effective.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: The results may indicate the effectiveness of the intervention.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: The results will prove that the intervention is effective.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: The results may indicate the effectiveness of the intervention.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 3: Overusing the same modal verb repeatedly throughout the paragraph.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: AI may help students. AI may save time. AI may change education.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: AI may help students, and it could also save time, which suggests that it can change education when used properly.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: AI may help students. AI may save time. AI may change education.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: AI may help students, and it could also save time, which suggests that it can change education when used properly.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 4: Using modal verbs unnecessarily for established facts.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: The sun may rise in the east.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: The sun rises in the east.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: The sun may rise in the east.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: The sun rises in the east.</p>
 </div>
 <div class="mt-8 p-4 bg-slate-50 border border-slate-200 rounded-2xl"><h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3" style="margin-top:0"><img src="images/reflection.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">REFLECTION HUB — Lesson 2</h3>
 <p class="text-slate-700 leading-relaxed mb-2">Think and write briefly:</p>
@@ -632,33 +637,33 @@
 <p class="text-slate-700 leading-relaxed mb-2"><strong>Estimate</strong> – Make an approximate judgment. Example: Educators estimate that AI could save hours of administrative work.</p>
 <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3"><img src="images/lesson.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">3.3 Lexical Verbs in Argumentative Writing</h3>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Overstated Claim: The results prove that AI improves grades.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Hedged: The findings suggest that AI may improve students’ writing efficiency.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Overstated Claim: The results prove that AI improves grades.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Hedged: The findings suggest that AI may improve students’ writing efficiency.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Overstated Claim: This method guarantees success.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Hedged: This approach appears to support better engagement in class.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Overstated Claim: This method guarantees success.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Hedged: This approach appears to support better engagement in class.</p>
 </div>
 <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3"><img src="images/common-errors.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">3.4 Common Errors in Using Lexical Verbs — Lesson 3</h3>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 1: Treating every reporting verb as a hedging verb.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: The results demonstrate that AI may help students.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: The results suggest that AI may help students.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: The results demonstrate that AI may help students.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: The results suggest that AI may help students.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 2: Using “suggest” without providing supporting evidence.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: This suggests that education is changing.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: Based on recent survey data, this suggests that education is changing.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: This suggests that education is changing.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: Based on recent survey data, this suggests that education is changing.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 3: Using “assume” as if it were a proven research finding.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: Researchers assume that AI improves learning.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: Researchers assume that AI may improve learning, and further testing is needed.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: Researchers assume that AI improves learning.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: Researchers assume that AI may improve learning, and further testing is needed.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 4: Repeating the same lexical verb too many times in one paragraph.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: The findings suggest this. The data suggest that. The study suggests that.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: The findings suggest this, and the data indicate that the study also supports this observation.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: The findings suggest this. The data suggest that. The study suggests that.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: The findings suggest this, and the data indicate that the study also supports this observation.</p>
 </div>
 <div class="mt-8 p-4 bg-slate-50 border border-slate-200 rounded-2xl"><h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3" style="margin-top:0"><img src="images/reflection.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">REFLECTION HUB — Lesson 3</h3>
 <p class="text-slate-700 leading-relaxed mb-2">Think and write briefly:</p>
@@ -762,33 +767,33 @@
 <p class="text-slate-700 leading-relaxed mb-2"><strong>Arguably</strong> – Arguably, learning to work with AI is more valuable than avoiding it.</p>
 <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3"><img src="images/lesson.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">4.3 Adverbs in Argumentative Writing</h3>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Overstated Claim: All students understand the rules.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Hedged: Students generally demonstrate different levels of understanding.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Overstated Claim: All students understand the rules.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Hedged: Students generally demonstrate different levels of understanding.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Overstated Claim: The new policy is completely effective.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Hedged: The new policy is partially effective, but adjustments may be needed.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Overstated Claim: The new policy is completely effective.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Hedged: The new policy is partially effective, but adjustments may be needed.</p>
 </div>
 <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3"><img src="images/common-errors.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">4.4 Common Errors in Using Hedging Adverbs — Lesson 4</h3>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 1: Stacking multiple hedging adverbs unnecessarily.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: The results may possibly and potentially indicate a strong connection.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: The results may indicate a possible connection.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: The results may possibly and potentially indicate a strong connection.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: The results may indicate a possible connection.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 2: Matching the wrong adverb to the intended meaning.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: The findings approximately prove the effectiveness of the program.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: The findings partially support the effectiveness of the program.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: The findings approximately prove the effectiveness of the program.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: The findings partially support the effectiveness of the program.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 3: Using approximating adverbs when exact figures are available.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: Approximately 250 participants scored 85% or higher, according to the table.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: A total of 250 participants scored 85% or higher, according to the table.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: Approximately 250 participants scored 85% or higher, according to the table.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: A total of 250 participants scored 85% or higher, according to the table.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 4: Placing the hedging adverb in an awkward or confusing position.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: The students possibly will finish the activity before noon.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: The students will possibly finish the activity before noon.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: The students possibly will finish the activity before noon.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: The students will possibly finish the activity before noon.</p>
 </div>
 <div class="mt-8 p-4 bg-slate-50 border border-slate-200 rounded-2xl"><h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3" style="margin-top:0"><img src="images/reflection.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">REFLECTION HUB — Lesson 4</h3>
 <p class="text-slate-700 leading-relaxed mb-2">Think and write briefly:</p>
@@ -876,12 +881,12 @@
 <p class="text-slate-700 leading-relaxed mb-2">Hedging adjectives are descriptive words that express possibility, probability, uncertainty, or the tentative nature of an idea or conclusion. They help writers qualify statements without treating them as absolute facts.</p>
 <h4 class="font-bold text-teal-700 mt-4 mb-1"><img src="images/example.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">Examples:</h4>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Without Hedging: The answer is correct.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">With Hedging: The answer is plausible.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Without Hedging: The answer is correct.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">With Hedging: The answer is plausible.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Without Hedging: The plan will work.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">With Hedging: The plan is likely to work.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Without Hedging: The plan will work.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">With Hedging: The plan is likely to work.</p>
 </div>
 <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3"><img src="images/example.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">5.2 Common Hedging Adjectives and Examples</h3>
 <h4 class="font-bold text-teal-700 mt-4 mb-1">Possibility and Probability:</h4>
@@ -912,33 +917,33 @@
 </div>
 <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3"><img src="images/lesson.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">5.4 Adjectives in Argumentative Writing</h3>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Overstated Claim: The policy works for everyone.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Hedged: The policy is likely effective for some groups.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Overstated Claim: The policy works for everyone.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Hedged: The policy is likely effective for some groups.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Overstated Claim: The proof is complete.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Hedged: The study provides partial evidence supporting the claim.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Overstated Claim: The proof is complete.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Hedged: The study provides partial evidence supporting the claim.</p>
 </div>
 <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3"><img src="images/common-errors.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">5.5 Common Errors in Using Hedging Adjectives — Lesson 5</h3>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 1: Confusing hedging adjectives with hedging adverbs.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: The activity has potentially to improve writing skills.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: The activity has the potential to improve writing skills.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: The activity has potentially to improve writing skills.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: The activity has the potential to improve writing skills.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 2: Choosing an adjective that expresses certainty when the evidence is weak.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: The explanation is definite.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: The explanation is plausible based on the available evidence.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: The explanation is definite.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: The explanation is plausible based on the available evidence.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 3: Combining too many hedging adjectives in the same sentence.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: It is possible and probable and likely that students will improve.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: Students are likely to improve with consistent practice.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: It is possible and probable and likely that students will improve.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: Students are likely to improve with consistent practice.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 4: Using hedging adjectives without context or supporting evidence.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: This is a tentative conclusion.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: Because the sample size was small, this is a tentative conclusion.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: This is a tentative conclusion.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: Because the sample size was small, this is a tentative conclusion.</p>
 </div>
 <div class="mt-8 p-4 bg-slate-50 border border-slate-200 rounded-2xl"><h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3" style="margin-top:0"><img src="images/reflection.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">REFLECTION HUB — Lesson 5</h3>
 <p class="text-slate-700 leading-relaxed mb-2">Think and write briefly:</p>
@@ -1074,37 +1079,37 @@
 <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3"><img src="images/lesson.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">6.5 Why Hedging Devices Are Essential in Argumentative Writing</h3>
 <p class="text-slate-700 leading-relaxed mb-2">Hedging devices help argumentative writers sound more credible, balanced, and persuasive. They show the reader that the writer understands the complexity of the issue and is not simply trying to force a one-sided opinion.</p>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Without Hedging: AI will replace all teachers.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">With Hedging: AI may support teachers but is unlikely to replace them entirely.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Without Hedging: AI will replace all teachers.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">With Hedging: AI may support teachers but is unlikely to replace them entirely.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Without Hedging: Social media causes anxiety.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">With Hedging: Excessive social media use could contribute to anxiety among some users.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Without Hedging: Social media causes anxiety.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">With Hedging: Excessive social media use could contribute to anxiety among some users.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Without Hedging: Everyone agrees with this idea.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">With Hedging: Many researchers suggest that this idea deserves serious consideration.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Without Hedging: Everyone agrees with this idea.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">With Hedging: Many researchers suggest that this idea deserves serious consideration.</p>
 </div>
 <h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3"><img src="images/common-errors.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">6.6 Common Errors When Using Hedging Devices in Argumentative Essays — Lesson 6</h3>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 1 — Using hedging only in the introduction and conclusion but not in the body paragraphs.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: AI may be useful. AI definitely solves many problems in education.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: AI may be useful, and it can potentially solve some problems in education when used responsibly.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: AI may be useful. AI definitely solves many problems in education.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: AI may be useful, and it can potentially solve some problems in education when used responsibly.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 2 — Over-hedging to the point that the thesis becomes unclear.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: It may possibly be somewhat plausible that AI could potentially help students to a certain extent.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: AI can potentially help students when guided by clear classroom policies.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: It may possibly be somewhat plausible that AI could potentially help students to a certain extent.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: AI can potentially help students when guided by clear classroom policies.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 3 — Mixing hedging language with extreme absolute words.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: Some students may believe that AI always gives the correct answer.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: Some students appear to believe that AI often gives helpful answers.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: Some students may believe that AI always gives the correct answer.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: Some students appear to believe that AI often gives helpful answers.</p>
 </div>
 <div class="p-4 bg-slate-50 border border-slate-200 rounded-2xl mb-3">
 <p class="text-slate-700 leading-relaxed mb-2">Error 4 — Forgetting to use hedging in the counterargument and rebuttal.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-red-800">Incorrect: The opposing side is completely wrong.</p>
-<p class="text-slate-700 leading-relaxed mb-2 font-medium text-emerald-800">Correct: The opposing side raises a reasonable concern, but the available evidence suggests that the benefits can outweigh the risks.</p>
+<p class="leading-relaxed mb-2 font-medium kw-bad">Incorrect: The opposing side is completely wrong.</p>
+<p class="leading-relaxed mb-2 font-medium kw-good">Correct: The opposing side raises a reasonable concern, but the available evidence suggests that the benefits can outweigh the risks.</p>
 </div>
 <div class="mt-8 p-4 bg-slate-50 border border-slate-200 rounded-2xl"><h3 class="font-serif text-xl sm:text-2xl font-bold text-slate-800 mt-8 mb-3" style="margin-top:0"><img src="images/reflection.png" alt="" aria-hidden="true" class="inline-block w-7 h-7 mr-2 align-middle">REFLECTION HUB — Lesson 6</h3>
 <p class="text-slate-700 leading-relaxed mb-2">Think and write briefly:</p>
@@ -1170,7 +1175,7 @@
                 <!-- Col 1 -->
                 <div>
                     <div class="flex items-center space-x-2 mb-3">
-                        <i class="fa-solid fa-house text-2xl text-teal-400" aria-hidden="true"></i>
+                        <img src="images/logo.png" alt="HEDGE logo" class="w-9 h-9 object-contain">
                         <span class="font-extrabold text-xl text-white tracking-wider">HEDGE</span>
                     </div>
                     <p class="text-xs leading-relaxed text-slate-400">
@@ -1261,17 +1266,17 @@
         function checkAct(id) {
             const box = document.getElementById(id), key = JSON.parse(box.dataset.key);
             const items = box.querySelectorAll('.act-item');
-            for (const it of items) { if (!it.querySelector('input:checked')) { box.querySelector('.act-msg').innerText = 'Please answer every item first.'; return; } }
+            for (const it of items) { if (!it.querySelector('input:checked')) { const msg = box.querySelector('.act-msg'); msg.className = 'act-msg text-sm font-bold kw-bad'; msg.innerText = 'Please answer every item first.'; return; } }
             let score = 0;
             items.forEach(it => {
                 const n = it.dataset.n, got = it.querySelector('input:checked').value, ok = got === key[n], fb = it.querySelector('.fb');
                 if (ok) score++;
-                fb.classList.remove('hidden', 'text-red-800', 'text-emerald-800');
-                fb.classList.add(ok ? 'text-emerald-800' : 'text-red-800');
+                fb.classList.remove('hidden', 'kw-bad', 'kw-good');
+                fb.classList.add(ok ? 'kw-good' : 'kw-bad');
                 fb.innerText = ok ? 'Correct!' : 'Not quite. Correct answer: ' + key[n];
                 it.querySelectorAll('input').forEach(r => r.disabled = true);
             });
-            box.querySelector('.act-msg').innerText = 'Score: ' + score + ' / ' + items.length;
+            const am = box.querySelector('.act-msg'); am.className = 'act-msg text-sm font-bold text-slate-700'; am.innerText = 'Score: ' + score + ' / ' + items.length;
             box.querySelector('.act-key').classList.remove('hidden');
         }
         function resetAct(id) {
@@ -1279,7 +1284,7 @@
             box.querySelectorAll('input').forEach(r => { r.checked = false; r.disabled = false; });
             box.querySelectorAll('.fb').forEach(f => f.classList.add('hidden'));
             box.querySelector('.act-key').classList.add('hidden');
-            box.querySelector('.act-msg').innerText = '';
+            const rm = box.querySelector('.act-msg'); rm.className = 'act-msg text-sm font-bold text-slate-700'; rm.innerText = '';
         }
 
         // --- WRITING LAB: real-time checker and 100-point score ---
@@ -1321,7 +1326,9 @@
             bar.className = 'h-2 rounded-full transition-all ' + color;
             document.getElementById('paragraph-score-label').innerText = label;
             const found = WL.absolute.filter(w => new RegExp('\\b' + w + '\\b').test(lower));
-            document.getElementById('overstate-note').innerText = words === 0 ? '' : (found.length ? 'Overstatement warning: remove ' + found.map(w => '"' + w + '"').join(', ') : 'No overstatements found.');
+            const note = document.getElementById('overstate-note');
+            note.className = 'text-xs font-semibold mt-1 ' + (found.length ? 'kw-bad' : 'kw-good');
+            note.innerText = words === 0 ? '' : (found.length ? 'Overstatement warning: remove ' + found.map(w => '"' + w + '"').join(', ') : 'No overstatements found.');
         }
 
     </script>
